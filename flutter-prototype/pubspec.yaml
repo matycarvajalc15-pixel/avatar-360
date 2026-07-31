@@ -1,0 +1,46 @@
+name: avatar_360
+description: Prototipo de captura de video 360° para generación de modelos 3D
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  camera: ^0.10.5+9            # Acceso a cámara
+  video_player: ^2.8.6         # Reproductor de video
+  http: ^1.2.1                 # HTTP/API requests
+  dio: ^5.4.3                  # HTTP avanzado con multipart/upload
+  provider: ^6.1.2             # Gestión de estado
+  go_router: ^13.2.1           # Navegación
+  flutter_3d_controller: ^1.3.3 # Visualizador 3D (glTF/OBJ)
+  model_viewer_plus: ^1.7.0    # Alternativa visualizador 3D
+  percent_indicator: ^4.2.3    # Indicador circular de progreso
+  lottie: ^3.1.2               # Animaciones
+  google_fonts: ^6.2.1         # Tipografía
+  image_picker: ^1.0.7         # Picker de media
+  permission_handler: ^11.3.1  # Permisos de cámara/micrófono
+  path_provider: ^2.1.3        # Rutas de archivo
+  shared_preferences: ^2.2.3   # Almacenamiento local
+  flutter_animate: ^4.5.0      # Animaciones declarativas
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/animations/
+    - assets/models/
+  fonts:
+    - family: SpaceGrotesk
+      fonts:
+        - asset: assets/fonts/SpaceGrotesk-Regular.ttf
+        - asset: assets/fonts/SpaceGrotesk-Bold.ttf
+          weight: 700

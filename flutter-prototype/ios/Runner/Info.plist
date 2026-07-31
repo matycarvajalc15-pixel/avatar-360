@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+  "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- ── Metadatos de la app ─────────────────────────────── -->
+    <key>CFBundleDevelopmentRegion</key>
+    <string>$(DEVELOPMENT_LANGUAGE)</string>
+    <key>CFBundleDisplayName</key>
+    <string>Avatar 360</string>
+    <key>CFBundleExecutable</key>
+    <string>$(EXECUTABLE_NAME)</string>
+    <key>CFBundleIdentifier</key>
+    <string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+    <key>CFBundleInfoDictionaryVersion</key>
+    <string>6.0</string>
+    <key>CFBundleName</key>
+    <string>avatar_360</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>$(FLUTTER_BUILD_NAME)</string>
+    <key>CFBundleSignature</key>
+    <string>????</string>
+    <key>CFBundleVersion</key>
+    <string>$(FLUTTER_BUILD_NUMBER)</string>
+
+    <!-- ── Permisos requeridos iOS ─────────────────────────── -->
+
+    <!-- Cámara — para grabar el video 360° -->
+    <key>NSCameraUsageDescription</key>
+    <string>Avatar 360 necesita acceso a tu cámara para grabar el video de 360° que se usará para generar tu modelo 3D personalizado.</string>
+
+    <!-- Micrófono — la cámara graba con audio por defecto -->
+    <key>NSMicrophoneUsageDescription</key>
+    <string>Necesitamos acceso al micrófono para grabar el video junto con la cámara.</string>
+
+    <!-- Fotos / Galería — para guardar el video localmente -->
+    <key>NSPhotoLibraryUsageDescription</key>
+    <string>Necesitamos acceso a tu galería para guardar el video grabado antes de procesarlo.</string>
+    <key>NSPhotoLibraryAddUsageDescription</key>
+    <string>Avatar 360 guardará el video en tu galería para que tengas una copia.</string>
+
+    <!-- Archivos locales (acceso a documentos descargados) -->
+    <key>NSDocumentsFolderUsageDescription</key>
+    <string>Avatar 360 necesita guardar el modelo 3D descargado en tu dispositivo.</string>
+
+    <!-- ── Orientaciones soportadas ────────────────────────── -->
+    <key>UISupportedInterfaceOrientations</key>
+    <array>
+        <string>UIInterfaceOrientationPortrait</string>
+        <string>UIInterfaceOrientationPortraitUpsDown</string>
+    </array>
+    <key>UISupportedInterfaceOrientations~ipad</key>
+    <array>
+        <string>UIInterfaceOrientationPortrait</string>
+        <string>UIInterfaceOrientationPortraitUpsDown</string>
+        <string>UIInterfaceOrientationLandscapeLeft</string>
+        <string>UIInterfaceOrientationLandscapeRight</string>
+    </array>
+
+    <!-- ── Flutter ─────────────────────────────────────────── -->
+    <key>UIMainStoryboardFile</key>
+    <string>Main</string>
+    <key>UIViewControllerBasedStatusBarAppearance</key>
+    <false/>
+    <key>CADisableMinimumFrameDurationOnPhone</key>
+    <true/>
+    <key>UIApplicationSupportsIndirectInputEvents</key>
+    <true/>
+
+    <!-- Esquema de URL para deep links -->
+    <key>CFBundleURLTypes</key>
+    <array>
+        <dict>
+            <key>CFBundleTypeRole</key>
+            <string>Editor</string>
+            <key>CFBundleURLName</key>
+            <string>avatar360</string>
+            <key>CFBundleURLSchemes</key>
+            <array>
+                <string>avatar360</string>
+            </array>
+        </dict>
+    </array>
+</dict>
+</plist>
