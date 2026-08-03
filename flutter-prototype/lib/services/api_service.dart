@@ -13,7 +13,8 @@ import 'package:http/http.dart' as http;
 ///   GET  /api/avatar/models      → retorna [{ id, name, modelUrl, date }]
 class ApiService {
   // ── Configuración ──────────────────────────────────────────────
-  static const String _baseUrl = 'https://api.tu-dominio.com'; // Cambia en producción
+  static const String _baseUrl =
+      'https://176c8070-882c-40fc-a7a1-36a62b79372f-00-3exfupa0dhrea.riker.replit.dev'; // Servidor Replit dev
 
   // Dio con interceptores de logging y retry
   late final Dio _dio;
