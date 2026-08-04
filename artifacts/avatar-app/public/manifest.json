@@ -1,0 +1,16 @@
+{
+  "name": "Avatar 360",
+  "short_name": "Avatar360",
+  "description": "A personal 3D avatar studio that fits in your phone.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fcfcfd",
+  "theme_color": "#fcfcfd",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    }
+  ]
+}
